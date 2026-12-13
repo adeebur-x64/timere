@@ -1,0 +1,43 @@
+html {
+    background-color:rgb(20, 20, 20);
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    font-size: 3em;
+    text-decoration: underline;
+}
+
+p {
+    font-size: 1.5em;
+}
+
+ul > li {
+    font-size: 1.5em;
+}
+
+ul > li > span {
+    text-decoration: underline;
+}
+
+ul > li > code {
+    background-color:rgb(15, 15, 15);
+    padding: 3px;
+    border-radius: 5px;
+}
+
+ul > li > code > span {
+    color:aqua;
+    font-weight: bold;
+}
+
+img {
+    border-radius: 1em;
+    height: 50vh;
+}
+
+.help {
+    position: fixed;
+    bottom: 0;
+}
