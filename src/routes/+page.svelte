@@ -11,6 +11,7 @@
         </li>
         <br>
         <li>the clue to solve the puzzle will be always present in the level. one hint for the clue will be provided for each level.</li>
+        <li>the answer to the puzzle will <b>always</b> be a singular word or multiple words written together <b>without</b> any space between them.</li>
         <li>
             to start, amend the following to the url: <br> <code>..vercel.app/<span>levels/level0</span></code> 
         </li>
