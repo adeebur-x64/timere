@@ -15,7 +15,7 @@
 
 <div class="help">
     <ul>
-        <li><span title="data value of something">hover for hint</span></li>
+        <li><span title="transparency is the key">hover for hint</span></li>
         <li>after you find the answer to the puzzle, amend it to the url in the following way: <br>
             <code>..vercel.app/<span>levels/[answer]</span></code>
         </li>
