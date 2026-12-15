@@ -3,8 +3,8 @@
 </script>
 
 <h1>level 14</h1>
-<img src={img} alt="something on a spoon">
-<p>where's the image? ohh... it's there but just the same colour as the site. <br> it so much looked like someone turned down the alpha of the image to 0 lol</p>
+<img src={img}>
+<p>where's the image? ohh... it's there but just the same colour as the site.</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>
 <span title="TO SOLVE THE PUZZLE, CLUE WILL NOT BE IN THE HELP SECTION. EVER!"></span>

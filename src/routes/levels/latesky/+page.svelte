@@ -3,7 +3,7 @@
 </script>
 
 <h1>level 4</h1>
-<img src={img} alt="a picture of some flowers?">
+<img src={img} alt="a picture of a wilted flowers">
 <p>a picture of... a wiltedflower ? <br> why did the dev add THIS image?</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>

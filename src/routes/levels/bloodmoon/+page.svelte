@@ -3,7 +3,7 @@
 </script>
 
 <h1>level 9</h1>
-<img src={img} alt="something on a spoon">
+<img src={img}>
 <p data-value="jsyvwxevwtivletw">i counted 4 stars?</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>
@@ -13,7 +13,7 @@
 
 <div class="help">
     <ul>
-        <li><span title="data value of something">hover for hint</span></li>
+        <li><span title="shift the letters by -4">hover for hint</span></li>
         <li>after you find the answer to the puzzle, amend it to the url in the following way: <br>
             <code>..vercel.app/<span>levels/[answer]</span></code>
         </li>

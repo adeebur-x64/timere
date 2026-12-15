@@ -3,7 +3,7 @@
 </script>
 
 <h1>level 10</h1>
-<img src={img} alt="something on a spoon">
+<img src={img}>
 <p>damn that's a high quality moon</p>
 
 <p style="color:transparent; font-size: 0.8em;">enhancement</p>

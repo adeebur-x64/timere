@@ -3,7 +3,7 @@
 </script>
 
 <h1>level 11</h1>
-<img src={img} alt="something on a spoon">
+<img src={img}>
 <p>this image is slightly more contrasting... makes it feel more brightened</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>

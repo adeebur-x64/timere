@@ -3,7 +3,7 @@
 </script>
 
 <h1>level 15</h1>
-<img src={img} alt="something on a spoon">
+<img src={img}>
 <p>that's a bit too stretched mate</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>

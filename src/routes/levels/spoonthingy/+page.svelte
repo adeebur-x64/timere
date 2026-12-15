@@ -3,8 +3,8 @@
 </script>
 
 <h1>level 8</h1>
-<img src={img} alt="something on a spoon">
-<p data-value="spoonthingy" style="color: red; --(bloodmoon)" >red moon... any reason behind this?</p>
+<img src={img}>
+<p data-value="spoonthingy" style="color: red; --here: (bloodmoon)" >red moon... any reason behind this?</p>
 
 <span title="BE CAREFUL HERE! YOU MAY SEE THE HINT WHEN YOU DON'T WANT TO!"></span>
 <span title="TO SOLVE THE PUZZLE, CLUE WILL NOT BE IN THE HELP SECTION. EVER!"></span>
