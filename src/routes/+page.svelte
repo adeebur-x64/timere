@@ -2,7 +2,7 @@
     <h1><u>timere</u></h1>
     <p>a simple puzzle game that requires thinking and carefully observing the hints to solve it</p>
     <ul>
-        <li>there are 50 levels in total</li>
+        <li>there are 40 levels in total</li>
         <li>look through the pages, even deep inside them and find the answers</li>
         <li>the answer to each level will gradually become harder to spot as you progress</li>
         <li>
