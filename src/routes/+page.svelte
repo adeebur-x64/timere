@@ -16,4 +16,5 @@
             to start, amend the following to the url: <br> <code>..vercel.app/<span>levels/level0</span></code> 
         </li>
     </ul>
+    {@html '<!-- part-2: access -->'}
 </div>
